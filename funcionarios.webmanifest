@@ -1,0 +1,15 @@
+{
+  "name": "Portal CMDV · Funcionarios",
+  "short_name": "Portal CMDV",
+  "description": "Portal de funcionarios del Colegio Maese Da Vinci",
+  "lang": "es-CL",
+  "start_url": "funcionarios.html?app=1",
+  "scope": "funcionarios.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1b6b42",
+  "icons": [
+    { "src": "icono-funcionarios-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icono-funcionarios-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

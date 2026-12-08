@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portal CMDV · Funcionarios</title>
+  <link rel="manifest" href="funcionarios.webmanifest">
+  <meta name="theme-color" content="#1b6b42">
+  <link rel="icon" href="logo.png">
+  <link rel="apple-touch-icon" href="icono-funcionarios-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Portal CMDV">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <script>
+    // Abierto desde el ícono del celular: directo al portal, sin mostrar esta página.
+    var PORTAL = "https://script.google.com/a/macros/maesedavinci.cl/s/AKfycby5El-LDjt9FJdh4cDT4AhVooXrjE9rZN2FYO9qHoBs0dLoiEB2xpQ1ptQpCgl2ZwAZtA/exec";
+    var desdeApp = /[?&]app=1/.test(location.search) || window.navigator.standalone === true ||
+      (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
+    if (desdeApp) location.replace(PORTAL);
+  </script>
+  <style>
+    :root { --verde: #1b6b42; --verde-claro: #e9f3ed; --texto: #1f2a24; --texto-2: #5b6b62; --borde: #dfe7e2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f3f6f4; color: var(--texto); }
+    main { max-width: 520px; margin: 0 auto; padding: 28px 18px 40px; }
+    .cab { text-align: center; }
+    .cab img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 6px 20px rgba(0,0,0,.12); background: #fff; }
+    h1 { font-size: 22px; margin: 16px 0 6px; }
+    .cab p { color: var(--texto-2); margin: 0 0 22px; font-size: 15px; line-height: 1.45; }
+    .btn { display: block; width: 100%; text-align: center; padding: 14px; border-radius: 12px; font-size: 16px; font-weight: bold; text-decoration: none; border: 0; cursor: pointer; font-family: inherit; }
+    .btn.prim { background: var(--verde); color: #fff; box-shadow: 0 4px 14px rgba(27,107,66,.3); }
+    .btn.sec { background: #fff; color: var(--verde); border: 1px solid var(--borde); margin-top: 10px; }
+    .caja { background: #fff; border: 1px solid var(--borde); border-radius: 14px; padding: 16px 18px; margin-top: 20px; }
+    .caja h2 { font-size: 15px; margin: 0 0 10px; }
+    ol { margin: 0; padding-left: 20px; } li { margin: 7px 0; line-height: 1.45; font-size: 14.5px; }
+    .k { display: inline-block; background: var(--verde-claro); color: #14532d; border-radius: 6px; padding: 1px 7px; font-weight: bold; font-size: 13.5px; white-space: nowrap; }
+    .nota { font-size: 12.5px; color: var(--texto-2); margin: 12px 0 0; line-height: 1.45; }
+    .ok { background: var(--verde-claro); color: #14532d; border-radius: 12px; padding: 12px 14px; font-size: 14px; margin-top: 14px; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="cab">
+    <img src="icono-funcionarios-180.png" alt="Sello del Colegio Maese Da Vinci">
+    <h1>Portal CMDV en tu celular</h1>
+    <p>Deja el portal de funcionarios como una aplicación más en tu pantalla de inicio: un toque y entras.</p>
+  </div>
+
+  <button type="button" class="btn prim" id="instalar" hidden>📲 Instalar en este teléfono</button>
+  <div class="ok" id="listo" hidden>✓ Listo. Busca el ícono <b>Portal CMDV</b> en tu pantalla de inicio.</div>
+
+  <div class="caja" id="android" hidden>
+    <h2>En Android (Chrome)</h2>
+    <ol>
+      <li>Toca el menú <span class="k">⋮</span> arriba a la derecha.</li>
+      <li>Elige <span class="k">Agregar a la pantalla principal</span> o <span class="k">Instalar aplicación</span>.</li>
+      <li>Confirma con <span class="k">Agregar</span>.</li>
+    </ol>
+  </div>
+
+  <div class="caja" id="iphone" hidden>
+    <h2>En iPhone</h2>
+    <ol>
+      <li>Abre esta página en <b>Safari</b> (no desde Gmail ni WhatsApp).</li>
+      <li>Toca <span class="k">Compartir ⬆︎</span> en la barra de abajo.</li>
+      <li>Baja y elige <span class="k">Agregar a inicio</span>, luego <span class="k">Agregar</span>.</li>
+    </ol>
+    <p class="nota">La primera vez que abras el ícono te pedirá entrar con tu cuenta <b>@maesedavinci.cl</b>; después queda recordada.</p>
+  </div>
+
+  <div class="caja" id="pc" hidden>
+    <h2>En el computador (Chrome o Edge)</h2>
+    <ol>
+      <li>En la barra de direcciones toca el ícono <span class="k">⊕ Instalar</span>, o el menú <span class="k">⋮</span> → <span class="k">Transmitir, guardar y compartir</span> → <span class="k">Instalar página como app</span>.</li>
+    </ol>
+  </div>
+
+  <a class="btn sec" id="abrir" href="#">Abrir el portal ahora</a>
+  <p class="nota">Entra con tu correo institucional <b>@maesedavinci.cl</b>. ¿Problemas? Escribe a Soporte Enlaces.</p>
+</main>
+<script>
+  document.getElementById("abrir").href = PORTAL;
+  var ua = navigator.userAgent;
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/.test(ua);
+  document.getElementById(ios ? "iphone" : android ? "android" : "pc").hidden = false;
+
+  // Chrome/Edge ofrecen instalar con un botón propio.
+  var aviso = null;
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault(); aviso = e;
+    document.getElementById("instalar").hidden = false;
+  });
+  document.getElementById("instalar").addEventListener("click", function () {
+    if (!aviso) return;
+    aviso.prompt();
+    aviso.userChoice.then(function () { aviso = null; document.getElementById("instalar").hidden = true; });
+  });
+  window.addEventListener("appinstalled", function () {
+    document.getElementById("instalar").hidden = true;
+    document.getElementById("listo").hidden = false;
+  });
+</script>
+</body>
+</html>
