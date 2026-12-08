@@ -1,6 +1,6 @@
 {
-  "name": "Portal CMDV · Funcionarios",
-  "short_name": "Portal CMDV",
+  "name": "Mi Comunidad · Portal Funcionarios",
+  "short_name": "Mi Comunidad",
   "description": "Portal de funcionarios del Colegio Maese Da Vinci",
   "lang": "es-CL",
   "start_url": "funcionarios.html?app=1",
