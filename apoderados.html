@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Portal del Apoderado · Colegio Maese da Vinci</title>
-<meta name="description" content="Servicios en línea del Colegio Maese da Vinci para apoderados: almuerzo, becas, entrevistas, firma de actas y Lirmi.">
+<meta name="description" content="Servicios en línea del Colegio Maese da Vinci para apoderados: almuerzo, entrevistas, firma de actas y Lirmi.">
 <meta name="theme-color" content="#01512f">
 <link rel="icon" href="logo.png">
 <style>
@@ -41,7 +41,7 @@ svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke
 .saludo p{margin:0;opacity:.92;max-width:600px}
 
 /* ---------- Destacados ---------- */
-.destacados{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.destacados{display:grid;grid-template-columns:1fr;gap:14px;margin-top:14px}
 .dest{--a:var(--v);display:flex;flex-direction:column;gap:10px;background:#fff;border-radius:18px;padding:18px;box-shadow:0 6px 18px rgba(1,61,36,.07);border:1px solid var(--b);transition:transform .2s,box-shadow .2s}
 .dest:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(1,61,36,.12)}
 .dest .cab{display:flex;align-items:center;gap:12px}
@@ -215,17 +215,6 @@ details.alerta summary{color:#b42318}
       <a class="boton" href="portal.html" target="_blank" rel="noopener">Ir a matrícula<svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
     </div>
   </article>
-  <article class="dest d-bec rev">
-    <div class="cab">
-      <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5L17 22l-5-3-5 3 1.5-8.5"/></svg></div>
-      <div><span class="chip"><i></i>Abierta</span><h3>Postulación a Becas 2027</h3></div>
-    </div>
-    <p>Postule en línea y adjunte los documentos del grupo familiar.</p>
-    <div class="acc">
-      <span class="cuenta"></span>
-      <a class="boton" href="portal.html?vista=becas" target="_blank" rel="noopener">Postular a beca<svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-    </div>
-  </article>
 </div>
 
 <!-- Indicadores en vivo desde la Agenda (solo totales). Si no cargan, se ocultan. -->
@@ -255,12 +244,6 @@ details.alerta summary{color:#b42318}
     <h3>Credencial de almuerzo</h3>
     <p>Autorización de salida en horario de almuerzo</p>
     <div class="pie-t"><span class="chip"><i></i>Hasta 13-11</span><span class="ir"><span>Firmar</span><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
-  </a>
-  <a class="tar t-bec rev" data-c="tramites" href="portal.html?vista=becas" target="_blank" rel="noopener">
-    <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5L17 22l-5-3-5 3 1.5-8.5"/></svg></div>
-    <h3>Becas 2027</h3>
-    <p>Postulación en línea con documentos</p>
-    <div class="pie-t"><span class="chip"><i></i>Abierta</span><span class="ir"><span>Postular</span><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
   </a>
   <a class="tar t-ent rev" data-c="colegio" href="agenda.html" target="_blank" rel="noopener">
     <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
@@ -299,7 +282,6 @@ details.alerta summary{color:#b42318}
 
 <div class="titulo"><h2>Preguntas frecuentes</h2></div>
 <div class="preguntas rev">
-  <details><summary>¿Quién puede postular a beca?</summary><p>El apoderado titular, suplente, madre o padre registrado en la ficha del estudiante. Prepare los documentos de ingresos del grupo familiar.</p></details>
   <details><summary>No me llegó el correo</summary><p>Revise spam o "Promociones". Si no aparece, pida al profesor jefe que confirme su correo registrado.</p></details>
   <details><summary>Reprogramar o cancelar una entrevista</summary><p>Use el enlace "Mis citas" del correo de confirmación, o "Ver mis entrevistas" en Entrevistas con docentes.</p></details>
   <details><summary>Perdí el enlace de firma</summary><p>Pida al docente que lo reenvíe. Su firma pendiente se conserva.</p></details>
